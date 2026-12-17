@@ -1,0 +1,7 @@
+node_modules
+dist
+*.log
+.vite
+test-results
+.cache
+smoke.png
