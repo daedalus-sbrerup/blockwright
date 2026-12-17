@@ -4,6 +4,8 @@ An editor for Minecraft builds that runs in the browser. You build with the real
 
 Everything happens on your own device. A build is saved in the browser as you work and is never uploaded.
 
+![The editor with a small house, the tools on the left and the block palette on the right](docs/editor.png)
+
 ## What it does
 
 - **3D view with the game's own block shapes and textures**: stairs, slabs, fences, walls, panes, doors, trapdoors, plants, glass and water look the way they do in the game, for all 1,311 blocks of Minecraft 26.4.
