@@ -14,6 +14,8 @@ npm run gen:data    # rewrite src/data from mcmeta (needs network)
 
 On a machine without Node, run them in `node:24` with the repository mounted, for example `docker run --rm -v "$PWD:/src" -w /src node:24 npm test`.
 
+A merge to `main` publishes the site: the `ci` workflow builds it, runs the tests and puts `dist/` on GitHub Pages (<https://sbrerup.github.io/blockwright/>). The site lives in a sub-folder there, so addresses in the page must stay relative (`base: './'` in `vite.config.ts`, `import.meta.env.BASE_URL` for files from `public/`).
+
 Before handing over a change: `npm run build`, `npm test`, and the browser walk-through below. Look at the page as well; a type check says nothing about a 3D view.
 
 ### Looking at the page and the browser walk-through

@@ -2,6 +2,8 @@
 
 An editor for Minecraft builds that runs in the browser. You build with the real blocks in a 3D view and export the result as a schematic for **Litematica** or a blueprint for **Axiom**, or as a Sponge schematic (WorldEdit, FastAsyncWorldEdit) or a vanilla structure file. Files of all four kinds can be opened and edited as well.
 
+**Open the editor: <https://sbrerup.github.io/blockwright/>**
+
 Everything happens on your own device. A build is saved in the browser as you work and is never uploaded.
 
 ![The editor with a small house, the tools on the left and the block palette on the right](docs/editor.png)
@@ -52,7 +54,7 @@ Or without Node on the machine:
 docker run --rm -it -v "$PWD:/src" -w /src -p 5173:5173 node:24 sh -c "npm install && npm run dev"
 ```
 
-`dist/` is a plain static site and works from any folder of any web server. The `Dockerfile` builds an image that serves it on port 8080:
+`dist/` is a plain static site and works from any folder of any web server. Every change on `main` is published to GitHub Pages, at the address above, once it has been built and tested. The `Dockerfile` builds an image that serves the same site on port 8080:
 
 ```sh
 docker build -t blockwright . && docker run --rm -p 8080:8080 blockwright
